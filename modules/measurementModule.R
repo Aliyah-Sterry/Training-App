@@ -17,8 +17,8 @@ IFRS17MeasurementUI <- function(id) {
 tagList(
   logo_bar,
     div(
-        class = "section-header",
-        h2("🔍 IFRS 17 Foundations and Standards Overview", class = "section-title-top")
+      class = "section-header",
+      h2("🔍 IFRS 17 Foundations and Standards Overview", class = "section-title-top")
     ),
       div(class = "module-section",
           h2("📖 IFRS 17 Glossary", class = "section-title"),
