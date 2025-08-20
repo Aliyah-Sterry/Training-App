@@ -3,25 +3,11 @@
 # ---- UI ----
 IFRS17Module1UI <- function(id) {
   ns <- NS(id)
-  logo_bar <- fluidRow(
-    class = "logo-bar",                     # you’ll style this in CSS
-    column(
-      width = 12,
-      tags$div(
-        class = "logo-wrapper d-flex justify-content-between align-items-center",
-        # left-hand logo
-        tags$img(
-          src   = "images/ira_logo_.png", class = "logo logo-afdb"),
-        # right-hand logo
-        tags$img(src   = "images/kenbright.png",  class = "logo logo-kenbright")
-      )
-    )
-  )
+  
 tagList(
-  logo_bar,
     div(
         class = "section-header",
-        h2("📘 Module 1 – Introduction & Scope of IFRS 17", class = "section-title-top")
+        h2("📘 Moduless 1 – General Insurance Data Checks", class = "section-title-top")
     ),
     div(class = "module-section",
           h3("🎯 Module Objective"),
@@ -48,7 +34,6 @@ tagList(
               )
           )
     ),
-
     div(class = "module-section",
       h3("🌐 Scope of IFRS 17"),
       p("An insurer is required to apply the Standard to the following:"),
@@ -69,6 +54,7 @@ tagList(
 
     div(class = "module-section image-timeline-wrapper",
       h3("🌐 Contracts outside the scope of IFRS 17", class = "section-subheading"),
+      tags$div(class = "table-responsive",
       tags$table(class = "ifrs-table-module1",
         tags$thead(
           tags$tr(
@@ -114,7 +100,8 @@ tagList(
             tags$td("Excluded from IFRS 17")
           )
         )
-      ),
+      )
+     ),
 
       # Highlighted note below table
       p(em("*Description of various standards have been provided in the List of IFRS & IAS Standards"),

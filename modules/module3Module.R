@@ -1,30 +1,16 @@
 # This module is for the IFRS 17 module 4
 IFRS17Module3UI <- function(id) {
   ns <- NS(id)
-  logo_bar <- fluidRow(
-    class = "logo-bar",                     # you’ll style this in CSS
-    column(
-      width = 12,
-      tags$div(
-        class = "logo-wrapper d-flex justify-content-between align-items-center",
-        # left-hand logo
-        tags$img(
-          src   = "images/ira_logo_.png", class = "logo logo-afdb"),
-        # right-hand logo
-        tags$img(src   = "images/kenbright.png",  class = "logo logo-kenbright")
-      )
-    )
-  )
+  
 tagList(
-  logo_bar,
-      div(
+        div(
           class = "section-header",
-          h2("📘 Module 3: Level of Aggregation", class = "section-title-top")
+          h2("📘 Module 3: Life Insurance Data Checks", class = "section-title-top")
       ),
 
         div(class = "module-section",
             h3("📖 Introduction"),
-            p("This module provides an overview on how insurance contracts are grouped for measurement and reporting as per IFRS 17 paragraph 14 to paragraph 24.")
+            p("This moduleddd provides an overview on how insurance contracts are grouped for measurement and reporting as per IFRS 17 paragraph 14 to paragraph 24.")
         ),
         
         div(class = "module-section",

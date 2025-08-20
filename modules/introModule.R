@@ -1,44 +1,38 @@
 IFRS17TrainingIntroUI <- function(id) {
   ns <- NS(id)
-  logo_bar <- fluidRow(
-    class = "logo-bar",                     # you’ll style this in CSS
-    column(
-      width = 12,
-      tags$div(
-        class = "logo-wrapper d-flex justify-content-between align-items-center",
-        # left-hand logo
-        tags$img(
-          src   = "images/ira_logo_.png", class = "logo logo-afdb"),
-        # right-hand logo
-        tags$img(src   = "images/kenbright.png",  class = "logo logo-kenbright")
-      )
-    )
-  )
+
 tagList(
-  logo_bar,
+
   div(class = "intro-outer-wrapper",
-      div(class = "ifrs17-intro-container",
-          
-          h1("IFRS 17 Digital Training Module"),
+      div(class ="ifrs17-intro-container",
+          h1(class="module-header", style = "color: #0137A6;", "KAFS Digital Training Module"),
         div(class = "modules-section", 
           p(class = "intro-lead",
-            "This self-paced module provides a structured overview of IFRS 17, including its objectives, core measurement models, and practical applications."
-           )
+            "Welcome to the ",
+            strong(em("Kenbright Actuarial and Financial Services Training Module,")),
+           ),
+          p(class = "intro-lead",
+            "This module will equip you with core knowledge, skills, and policies needed to perform actuarial work to our company’s standards. You’ll learn how to value insurance liabilities, validate and protect data, follow review processes, and engage in continuous professional development, ensuring your work meets both internal and regulatory requirements.")
+           
           ),
           # hr(class = "divider"),
         div(class = "modules-section",  
-            h2(class = "cover-title", "What This Module Covers"),
+            h2(class = "cover-title", style = "color: #0137A6;", "What This Module Covers"),
             tags$ul(class = "cover-list",
               tags$li(class = "cover-box",
-                span(class = "cover-icon", "✅"),
-                span(class = "cover-text", "Objectives and scope of IFRS 17")
+                span(class = "cover-icon", "🧮"),
+                span(class = "cover-text", "Insurance valuation fundamentals")
               ),
               tags$li(class = "cover-box",
-                span(class = "cover-icon", "🧩"),
-                span(class = "cover-text", "How insurance contracts are grouped, measured, and presented")
+                span(class = "cover-icon", "📝"),
+                span(class = "cover-text", "QAS Reporting and policy training")
               ),
               tags$li(class = "cover-box",
-                span(class = "cover-icon", "📚"),
+                span(class = "cover-icon", "📊"),
+                span(class = "cover-text", "Data checks and validation techniques")
+              ),
+              tags$li(class = "cover-box",
+                span(class = "cover-icon", "🧠"),
                 span(class = "cover-text", "Interactive assessments, quizzes, and application-driven learning")
               )
           )
@@ -48,32 +42,25 @@ tagList(
           div(class = "modules-section",
             h2(class = "modules-title", "📚 Course Modules"),
             div(class = "module-grid",
-              div(class = "module-item", "📘 Module 1: Introduction and Scope of IFRS 17"),
-              div(class = "module-item", "📄 Module 2: Combination and Separation of Insurance Contracts"),
-              div(class = "module-item", "📦 Module 3: Level of Aggregation"),
-              div(class = "module-item", "⏱️ Module 4: Recognition of Insurance Contracts"),
-              div(class = "module-item", "📐 Module 5: Measurement on Initial Recognition"),
-              div(class = "module-item", "📊 Module 6: Subsequent Measurement"),
-              div(class = "module-item", "💰 Module 7: Discounting, CSM & Risk Adjustment"),
-              div(class = "module-item", "⚠️ Module 8: Onerous Contracts"),
-              div(class = "module-item", "📥 Module 9: Premium Allocation Approach"),
-              div(class = "module-item", "📤 Module 10: Reinsurance Contracts Held"),
-              div(class = "module-item", "💼 Module 11: Investment Contracts with DPF"),
-              div(class = "module-item", "✏️ Module 12: Modification & Derecognition"),
-              div(class = "module-item", "📑 Module 13: Presentation of Financial Statements"),
-              div(class = "module-item", "📈 Module 14: Insurance Service Result"),
-              div(class = "module-item", "📉 Module 15: Insurance Finance Income or Expenses")
+              div(class = "module-item", "🗃️Module 1: General Insurance Data Checks"),
+              div(class = "module-item", "🛡️Module 2: General Insurance Valuation"),
+              div(class = "module-item", "📋Module 3: Life Insurance Data Checks"),
+              div(class = "module-item", "❤️‍🩹Module 4: Life Insurance Valuation"),
+              div(class = "module-item", "👨‍💼Module 5: Actuarial Work Review Policy"),
+              div(class = "module-item", "🔒Module 6: Data Protection Policy"),
+              div(class = "module-item", "🎓Module 7: Training and Development Policy"),
+              div(class = "module-item", "📁Module 8: KAFS Client Folder Saving Format")
             )
           ),
 
           # ——— New Objectives & Scope Section ———
           div(class = "modules-section",
-          div(class = "intro-section-header", "Key Objectives & Scope of IFRS 17"),
+          div(class = "intro-section-header", "Key Objectives "),
           tags$ul(class = "objectives-list",
-            tags$li("🏷️ Establish a single, consistent framework for all insurance contracts"),
-            tags$li("📈 Recognize profits in line with service delivery"),
-            tags$li("🔍 Improve comparability between insurers"),
-            tags$li("🌍 Applies to insurance, reinsurance, and specific investment contract")
+            tags$li("🧮 Valuation of General and Life Insurance"),
+            tags$li("📊 Explore Key insurance data checks"),
+            tags$li("🔍 Understanding internal review and sign-off processes"),
+            tags$li("🔒 Safeguarding personal and sensitive data")
           )),
         div(class = "modules-section",         
           div(
@@ -85,20 +72,17 @@ tagList(
             ),
             # Two shorter paragraphs, with key phrases emphasized
             p(
-              "IFRS 17 transforms how insurers measure and report obligations. It promotes ", 
-              strong("transparency"), " and ",
-              strong("consistency"), " across global financial statements."
-              
+              "The quality of our work directly impacts our clients’ decisions, compliance, and reputation. Accurate valuations, reliable data analysis, and robust review processes are essential to delivering advice our clients can trust."
             ),
             p(
-              "By the end of this course, you'll understand which contracts fall under IFRS 17, how to apply the standard effectively, and how it impacts insurers, regulators, and stakeholders."
+              "This module builds the skills and standards needed to deliver work that meets industry expectations and strengthens our client relationships and reputation."
             )
           )),
           div(
             class = "intro-nav",
             actionButton(
               ns("to_measurement"),
-              label = tagList(icon("arrow-right"), "Next: Measurement Models"),
+              label = tagList(icon("arrow-right"), "Next: Training Links"),
               class = "control-button-tavnav"
             )
           )
