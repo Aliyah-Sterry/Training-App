@@ -1,4 +1,4 @@
-IFRS17TrainingIntroUI <- function(id) {
+IntroModuleUI <- function(id) {
   ns <- NS(id)
 
 tagList(
@@ -82,7 +82,7 @@ tagList(
             class = "intro-nav",
             actionButton(
               ns("to_measurement"),
-              label = tagList(icon("arrow-right"), "Next: Training Links"),
+              label = tagList(icon("arrow-right"), "Next: QAS Reports and Policies"),
               class = "control-button-tavnav"
             )
           )
@@ -95,7 +95,7 @@ tagList(
 
 
 
-IFRS17TrainingIntroServer <- function(id) {
+IntroModuleServer <- function(id) {
   moduleServer(id, function(input, output, session) {
  
     to_measurement <- reactive(input$to_measurement)

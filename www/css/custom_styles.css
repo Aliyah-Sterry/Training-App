@@ -665,5 +665,85 @@ table.dataTable tr.shown {
 }
 
 
+/* Background Gradient Inspired by IFRS17game.com */
+body {
+  background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+  font-family: 'Poppins', sans-serif;
+  color: white;
+}
+
+/* Animated Title */
+.animated-title {
+  font-size: 2.5em;
+  text-align: center;
+  color: #fff;
+  animation: pulse 2s infinite;
+}
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+/* Intro Text */
+.intro-text {
+  font-size: 1.2em;
+  background: rgba(255,255,255,0.1);
+  padding: 20px;
+  border-radius: 15px;
+  color: #f0eaff;
+  margin: 20px auto;
+  width: 80%;
+}
+
+/* Objectives Styling */
+.gradient-box {
+  background: linear-gradient(135deg, #ff6a00 0%, #ee0979 100%);
+  padding: 20px;
+  border-radius: 20px;
+  margin: 20px auto;
+  width: 80%;
+  color: white;
+  text-align: left;
+}
+.objectives-list li {
+  margin: 10px 0;
+  font-size: 1.1em;
+}
+.objective-check {
+  margin-right: 10px;
+}
+
+/* Sub-Boxes */
+.sub-box {
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 15px;
+  padding: 20px;
+  margin: 20px auto;
+  width: 80%;
+}
+
+/* MCQ Button */
+.btn-mcq {
+  font-size: 1.5em;
+  padding: 20px;
+  border-radius: 50px;
+  background: #ff6a00;
+  color: white;
+  display: block;
+  margin: 20px auto;
+  transition: transform 0.3s;
+}
+.btn-mcq:hover { transform: scale(1.1); }
+
+/* Submit Button */
+.btn-submit {
+  background: #00c6ff;
+  color: white;
+  font-size: 1.2em;
+  padding: 15px;
+  border-radius: 30px;
+}
 
 
